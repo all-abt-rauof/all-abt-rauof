@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm [Your Name] 👋</h1>
+<h1 align="center">Hi there, I'm Rauof👋</h1>
 <p align="center">
   <i>Learning, building, and getting better with every commit 🚀</i>
 </p>
@@ -7,7 +7,7 @@
 
 ### 🌟 About me
 - 🌱 Currently learning: **Java, Python & data analysis**
-- 🔭 Working on: **[your next project]**
+- 🔭 Working on: **Nothing**
 - 🎯 Open to: **[internships / collaboration / freelance]**
 
 ### 🛠️ Tech I use
