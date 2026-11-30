@@ -28,7 +28,7 @@
 </p>
 
 ### 📫 Let's connect
-[![Email](https://img.shields.io/badge/-Email-D14836?logo=gmail&logoColor=white)](mailto:your@email.com)
+[![Email](https://img.shields.io/badge/-Email-D14836?logo=gmail&logoColor=white)](mailto:rauofofficial@email.com)
 
 ---
 <p align="center">✨ Thanks for stopping by! ✨</p>
